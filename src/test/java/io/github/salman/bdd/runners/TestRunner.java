@@ -9,7 +9,7 @@ import org.testng.annotations.DataProvider;
  * -Dthreads, default 4). Filter with -Dcucumber.filter.tags="@smoke".
  */
 @CucumberOptions(
-        features = "src/test/resources/features",
+        features = "classpath:features",
         glue = "io.github.salman.bdd.steps",
         plugin = {
                 "pretty",
