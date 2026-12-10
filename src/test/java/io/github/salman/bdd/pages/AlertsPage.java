@@ -10,7 +10,7 @@ public class AlertsPage extends BasePage {
 
     public AlertsPage openPage() {
         open("/javascript_alerts");
-        visible(result);
+        visible(By.xpath("//h3[normalize-space()='JavaScript Alerts']"));
         return this;
     }
 
